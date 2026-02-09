@@ -1,0 +1,24 @@
+{
+  "name": "zepp-os",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "clean": "pnpm dlx rimraf --glob **/node_modules **/pnpm-lock.yaml **/package-lock.json **/dist",
+    "dep:major": "pnpm dlx npm-check-updates --packageFile '**/package.json' -u",
+    "dep:minor": "pnpm dep:major -t minor",
+    "zeus": "zeus"
+  },
+  "keywords": [],
+  "author": "",
+  "devDependencies": {
+    "@zeppos/zeus-cli": "^1.8.2",
+    "zeppos-app-utils": "link:./node_modules/@zeppos/zeus-cli/private-modules/zeppos-app-utils"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "sharp"
+    ]
+  }
+}
